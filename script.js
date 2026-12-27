@@ -15,7 +15,7 @@ const finalScoreDisplay = document.getElementById('finalScore');
 const recordUpdateDisplay = document.getElementById('recordUpdate');
 
 const MAX_POWER = 100;
-const POWER_PER_CLICK = 1;
+const POWER_PER_CLICK = 0.5;
 
 function decayPower() {
     if (gameActive && currentPower > 0) {
