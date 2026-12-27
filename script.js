@@ -16,7 +16,13 @@ const recordUpdateDisplay = document.getElementById('recordUpdate');
 
 const MAX_POWER = 100;
 const POWER_PER_CLICK = 10;
-const DECAY_PER_SECOND = 2;
+
+function decayPower() {
+    if (gameActive && currentPower > 0) {
+        currentPower = Math.max(0, currentPower - 0.02);
+        updateMeterDisplay();
+    }
+}
 
 function initializeUser() {
     const userId = localStorage.getItem('userId');
@@ -71,8 +77,8 @@ function startGame() {
     resetButton.disabled = true;
     resultDiv.style.display = 'none';
     
-    // Start decay interval
-    decayInterval = setInterval(decayPower, 1000);
+    // Start decay interval - runs every 10ms
+    decayInterval = setInterval(decayPower, 10);
     
     // Start game timer
     timerInterval = setInterval(() => {
