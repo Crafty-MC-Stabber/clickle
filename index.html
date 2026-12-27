@@ -3,16 +3,16 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>CliQup - Click Challenge</title>
+    <title>Clickle - Strength Meter</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <div class="container">
-        <h1>CliQup</h1>
-        <p class="subtitle">Click as fast as you can!</p>
+        <h1>Clickle</h1>
+        <p class="subtitle">Test your strength!</p>
         
         <div class="user-info">
-            <p>Your Record: <span id="userRecord">0</span> clicks</p>
+            <p>Your Record: <span id="userRecord">0</span></p>
         </div>
         
         <div class="game-area">
@@ -20,8 +20,15 @@
                 <div class="timer-display" id="timer">30</div>
             </div>
             
+            <div class="meter-container">
+                <div class="meter-bar">
+                    <div class="meter-fill" id="meterFill"></div>
+                </div>
+                <div class="meter-value" id="meterValue">0</div>
+            </div>
+            
             <div class="button-container">
-                <button id="gameButton" class="game-button">START</button>
+                <button id="gameButton" class="game-button">HIT!</button>
             </div>
             
             <div class="controls">
@@ -32,7 +39,7 @@
         
         <div class="result" id="result" style="display: none;">
             <h2>Game Over!</h2>
-            <p class="final-score">You got <span id="finalScore">0</span> clicks!</p>
+            <p class="final-score">Max power: <span id="finalScore">0</span></p>
             <p class="record-update" id="recordUpdate"></p>
         </div>
     </div>
