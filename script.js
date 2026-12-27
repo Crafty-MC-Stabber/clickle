@@ -38,13 +38,6 @@ function updateMeterDisplay() {
     powerDisplay.textContent = Math.floor(currentPower);
 }
 
-function decayPower() {
-    if (gameActive && currentPower > 0) {
-        currentPower = Math.max(0, currentPower - DECAY_PER_SECOND);
-        updateMeterDisplay();
-    }
-}
-
 function handleClick() {
     if (!gameActive) {
         startGame();
