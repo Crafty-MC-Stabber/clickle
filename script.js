@@ -9,11 +9,10 @@ const gameButton = document.getElementById('gameButton');
 const resetButton = document.getElementById('resetButton');
 const timerDisplay = document.getElementById('timer');
 const meterFill = document.getElementById('meterFill');
-const meterValue = document.getElementById('meterValue');
+const powerDisplay = document.getElementById('powerDisplay');
 const resultDiv = document.getElementById('result');
 const finalScoreDisplay = document.getElementById('finalScore');
 const recordUpdateDisplay = document.getElementById('recordUpdate');
-const userRecordDisplay = document.getElementById('userRecord');
 
 const MAX_POWER = 100;
 const POWER_PER_CLICK = 10;
@@ -30,7 +29,7 @@ function initializeUser() {
 function updateMeterDisplay() {
     const percentage = (currentPower / MAX_POWER) * 100;
     meterFill.style.height = percentage + '%';
-    meterValue.textContent = Math.floor(currentPower);
+    powerDisplay.textContent = Math.floor(currentPower);
 }
 
 function decayPower() {
